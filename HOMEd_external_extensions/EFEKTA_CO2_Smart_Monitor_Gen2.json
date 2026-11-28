@@ -33,7 +33,7 @@
             "options": {
                 "customAttributes_1": {
 					"identify": {
-                        "type": "value",
+                        "type": "enum",
                         "clusterId": 3,
                         "attributeId": 0,
                         "dataType": 33,
@@ -164,11 +164,11 @@
                     }
                 },
 				"identify": {
-                    "type": "number",
-                    "min": 0,
-                    "max": 10,
-                    "step": 1,
-					"unit": "sec"
+                    "type": "select",
+                    "enum": {
+                        "5": "5sec",
+                        "30": "30sec"
+                    }
                 },
 				"light": [
                     "level"
@@ -181,7 +181,8 @@
                     "type": "number",
                     "min": 0,
                     "max": 10,
-                    "step": 0.5
+                    "step": 0.1,
+					"round": 1
                 },
                 "nightBacklight": {
                     "type": "toggle"
@@ -257,7 +258,7 @@
         },
         {
             "modelNames": [
-                "EFEKTA_AQ_Smart_Monitor_Gen2"
+                "EFEKTA_CO2_Smart_Monitor_Gen2"
             ],
             "properties": [
                 "illuminance",
@@ -282,7 +283,7 @@
         },
         {
             "modelNames": [
-                "EFEKTA_AQ_Smart_Monitor_Gen2"
+                "EFEKTA_CO2_Smart_Monitor_Gen2"
             ],
             "properties": [
                 "co2"
@@ -297,7 +298,7 @@
         },
         {
             "modelNames": [
-                "EFEKTA_AQ_Smart_Monitor_Gen2"
+                "EFEKTA_CO2_Smart_Monitor_Gen2"
             ],
             "properties": [
                 "temperature",
